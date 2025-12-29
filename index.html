@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin Sophie - Guichet unique pour vos démarches administratives.">
+    <title>Admin Sophie - Votre Guichet Unique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo-site">
+                <span class="logo-icon">AS</span>
+                <span>Admin Sophie</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#infos">Infos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1>Simplifiez votre vie <br> administrative</h1>
+            <p>Accédez à tous vos services publics en un seul lieu. Un accompagnement de proximité pour vos démarches.</p>
+            <a href="#services" class="cta-button">Découvrir nos services</a>
+        </div>
+        
+        <div class="hero-logo-container">
+            <img src="logo.png" alt="Admin Sophie Logo" class="main-hero-logo">
+        </div>
+    </div>
+</section>
+
+        <section class="section" id="services">
+            <h2 class="section-title">Mes Services</h2>
+            <div class="services-grid">
+                
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="service-icon fa-solid fa-pen-nib"></i>
+                            <h3>Travaux Bureautiques</h3>
+                            <p>courriers officiels, demande de recours, formulaire CERFA, Correction et mise en page CV, lettre de motiv, rapport.</p>
+                            <span class="read-more">Cliquer pour retourner <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Travaux Bureautiques</h3>
+                            <p>Rédiger un courrier administratif ou remplir un formulaire complexe demande du temps et de la précision.. Grâce à une plume soignée et une connaissance des codes de l'administration, je m'assure que vos demandes sont claires, professionnelles et qu'elles reçoivent l'attention qu'elles méritent.</p>
+                            <a href="etat-civil.html" class="cta-mini" onclick="event.stopPropagation();">Page complète</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="service-icon fa-solid fa-briefcase"></i>
+                            <h3>Emploi & Formation</h3>
+                            <p>Recherche et insertion professionnelle.</p>
+                            <span class="read-more">Cliquer pour retourner <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Emploi & Formation</h3>
+                            <p>Aide à l'inscription France Travail, création de CV, lettres de motivation et recherche de formations adaptées.</p>
+                            <a href="emploi-formation.html" class="cta-mini" onclick="event.stopPropagation();">Page complète</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="service-icon fa-solid fa-heart-pulse"></i>
+                            <h3>Gestion Du Courrier Et Du Courriel</h3>
+                            <p>Gestion de la Correspondance, Tri et Traitement Immédiat, Organisation et Archivage, Envoi des courriers et colis.</p>
+                            <span class="read-more">Cliquer pour retourner <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Gestion Du Courrier Et Du Courriel</h3>
+                            <p>Ne laissez plus vos boîtes aux lettres déborder. Je trie, traite et classe vos courriers papiers ainsi que vos e-mails pour que vous ne passiez plus à côté d'une information cruciale. De l'archivage rigoureux à la réponse aux messages urgents, j'organise vos flux de communication pour qu’ils soient toujours fluides, sécurisés et parfaitement rangés.</p>
+                            <a href="sante-assurance.html" class="cta-mini" onclick="event.stopPropagation();">Page complète</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="service-icon fa-solid fa-house-chimney"></i>
+                            <h3>Logement & Énergie</h3>
+                            <p>Aides CAF et factures d'énergie.</p>
+                            <span class="read-more">Cliquer pour retourner <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Logement & Énergie</h3>
+                            <p>Demandes d'APL, dossiers de logement social, chèque énergie et litiges liés aux fournisseurs.</p>
+                            <a href="logement-energie.html" class="cta-mini" onclick="event.stopPropagation();">Page complète</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="infos" style="background-color: #f1f5f9; max-width: 100%;">
+            <div style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
+                <h2 class="section-title">Informations Pratiques</h2>
+                <div class="form-grid">
+                    <div class="info-card">
+                        <h3><i class="fa-solid fa-clock"></i> Horaires</h3>
+                        <p>Lundi - Vendredi : 09h00 - 17h00</p>
+                        <p>Samedi : 09h00 - 12h00</p>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fa-solid fa-handshake"></i> Engagements</h3>
+                        <p>Confidentialité absolue</p>
+                        <p>Accès PMR & Accueil gratuit</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="contact-form">
+                <h2 id="contact-title">Prêt à simplifier <br> vos démarches ?</h2>
+                
+                <form class="form-grid">
+                    <div class="form-group">
+                        <label>Comment vous appelez-vous ?</label>
+                        <input type="text" placeholder="Votre nom complet" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Où vous répondre ?</label>
+                        <input type="email" placeholder="Votre adresse email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quel service ?</label>
+                        <select required>
+                            <option value="" disabled selected>Choisir un service</option>
+                            <option value="redaction">Rédaction</option>
+                            <option value="emploi">Emploi</option>
+                            <option value="sante">Santé</option>
+                            <option value="logement">Logement</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Téléphone</label>
+                        <input type="tel" placeholder="06 .. .. .. ..">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Dites-moi en plus</label>
+                        <textarea rows="4" placeholder="Décrivez votre situation..."></textarea>
+                    </div>
+
+                    <div class="full-width">
+                        <button type="submit" class="submit-button">
+                            Envoyer ma demande <i class="fa-solid fa-arrow-right-long"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>10 impasses de montededou, 81130 Mailhoc</p>
+        <p>&copy; 2025 Admin Sophie - <a href="#">Mentions légales</a></p>
+    </footer>
+
+</body>
+</html>
